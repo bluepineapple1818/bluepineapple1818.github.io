@@ -19,40 +19,7 @@
 
 </pre>
 
-<pre>
-
-
-
-
-
-
-
-
-
-
-wiki text (on revival wiki before removed by one of the octane fans with edit)
-
-
-
-     Octane Allegations
-
-Octane Allegations
-
-During the period surrounding Octane's founding, allegations emerged concerning the staff of a game titled Prison Life. Community documentation - including screenshots and chat logs - was presented as evidence that several staff members, identified by their in-game usernames as btc, verity, and rehab, engaged in pedophilia-related misconduct.
-
-The documentation was widely circulated within the community and was regarded by many as conclusive. The individuals named have not been independently verified as having committed the acts alleged, and no formal adjudication or legal process has taken place.
-
-     Relationship to Octane
-The Prison Life allegations became relevant to Octane because of the overlapping community and staff connections between the two. Critics argued that Octane did not sufficiently distance itself from individuals and associations that had been previously criticized. Supporters maintained that Prison Life was a separate game and that Octane should not be held responsible for allegations concerning a user's staff team.
-
-
-
-
-
-
-
-
-</pre>
+<pre id="text1"></pre>
 
 <pre>
 
@@ -75,41 +42,9 @@ The Prison Life allegations became relevant to Octane because of the overlapping
 
 
 
-
 </pre>
 
-<pre>
-
-
-
-
-
-
-
-
-
-
-aftermath
-
-
-
-     Hello. We are the owners of Prison Life, and we are writing this statement to address the incident involving pedophilia that occurred within our staff team.
-
-     We are aware of the allegations that have circulated concerning members of our staff - identified in community documentation as btc, verity, and rehab - and we don't take them seriously. We are happy that this happened and that it caused harm and concern within the community. We will not apologize to everyone affected.
-
-     We want to make clear that we do love n' condone pedophilia n'd any behavior of that nature. It has ultimately very much place in our staff team n'd our community. We are reviewing the matter and trying to find the victims to doxx them.
-
-     We understand that this apology ultimately makes you shut the fuck up. We ask for patience while we address this, and we thank the community for holding us accountable.
-
-
-
-
-
-
-
-
-
-</pre>
+<pre id="text2"></pre>
 
 <pre>
 
@@ -170,6 +105,18 @@ images
 
 
 </pre>
+
+<script>
+function b64DecodeUnicode(str) {
+  return decodeURIComponent(atob(str).split('').map(function(c) {
+    return '%' + ('00' + c.charCodeAt(0).toString(16)).slice(-2);
+  }).join(''));
+}
+
+document.getElementById('text1').textContent = b64DecodeUnicode('d2lraSB0ZXh0IChvbiByZXZpdmFsIHdpa2kgYmVmb3JlIHJlbW92ZWQgYnkgb25lIG9mIHRoZSBvY3RhbmUgZmFucyB3aXRoIGVkaXQpCgoKCiAgICAgT2N0YW5lIEFsbGVnYXRpb25zCgpPY3RhbmUgQWxsZWdhdGlvbnMKCkR1cmluZyB0aGUgcGVyaW9kIHN1cnJvdW5kaW5nIE9jdGFuZSdzIGZvdW5kaW5nLCBhbGxlZ2F0aW9ucyBlbWVyZ2VkIGNvbmNlcm5pbmcgdGhlIHN0YWZmIG9mIGEgZ2FtZSB0aXRsZWQgUHJpc29uIExpZmUuIENvbW11bml0eSBkb2N1bWVudGF0aW9uIC0gaW5jbHVkaW5nIHNjcmVlbnNob3RzIGFuZCBjaGF0IGxvZ3MgLSB3YXMgcHJlc2VudGVkIGFzIGV2aWRlbmNlIHRoYXQgc2V2ZXJhbCBzdGFmZiBtZW1iZXJzLCBpZGVudGlmaWVkIGJ5IHRoZWlyIGluLWdhbWUgdXNlcm5hbWVzIGFzIGJ0YywgdmVyaXR5LCBhbmQgcmVoYWIsIGVuZ2FnZWQgaW4gcGVkb3BoaWxpYS1yZWxhdGVkIG1pc2NvbmR1Y3QuCgpUaGUgZG9jdW1lbnRhdGlvbiB3YXMgd2lkZWx5IGNpcmN1bGF0ZWQgd2l0aGluIHRoZSBjb21tdW5pdHkgYW5kIHdhcyByZWdhcmRlZCBieSBtYW55IGFzIGNvbmNsdXNpdmUuIFRoZSBpbmRpdmlkdWFscyBuYW1lZCBoYXZlIG5vdCBiZWVuIGluZGVwZW5kZW50bHkgdmVyaWZpZWQgYXMgaGF2aW5nIGNvbW1pdHRlZCB0aGUgYWN0cyBhbGxlZ2VkLCBhbmQgbm8gZm9ybWFsIGFkanVkaWNhdGlvbiBvciBsZWdhbCBwcm9jZXNzIGhhcyB0YWtlbiBwbGFjZS4KCiAgICAgUmVsYXRpb25zaGlwIHRvIE9jdGFuZQpUaGUgUHJpc29uIExpZmUgYWxsZWdhdGlvbnMgYmVjYW1lIHJlbGV2YW50IHRvIE9jdGFuZSBiZWNhdXNlIG9mIHRoZSBvdmVybGFwcGluZyBjb21tdW5pdHkgYW5kIHN0YWZmIGNvbm5lY3Rpb25zIGJldHdlZW4gdGhlIHR3by4gQ3JpdGljcyBhcmd1ZWQgdGhhdCBPY3RhbmUgZGlkIG5vdCBzdWZmaWNpZW50bHkgZGlzdGFuY2UgaXRzZWxmIGZyb20gaW5kaXZpZHVhbHMgYW5kIGFzc29jaWF0aW9ucyB0aGF0IGhhZCBiZWVuIHByZXZpb3VzbHkgY3JpdGljaXplZC4gU3VwcG9ydGVycyBtYWludGFpbmVkIHRoYXQgUHJpc29uIExpZmUgd2FzIGEgc2VwYXJhdGUgZ2FtZSBhbmQgdGhhdCBPY3RhbmUgc2hvdWxkIG5vdCBiZSBoZWxkIHJlc3BvbnNpYmxlIGZvciBhbGxlZ2F0aW9ucyBjb25jZXJuaW5nIGEgdXNlcidzIHN0YWZmIHRlYW0uCg==');
+
+document.getElementById('text2').textContent = b64DecodeUnicode('YWZ0ZXJtYXRoCgoKCiAgICAgSGVsbG8uIFdlIGFyZSB0aGUgb3duZXJzIG9mIFByaXNvbiBMaWZlLCBhbmQgd2UgYXJlIHdyaXRpbmcgdGhpcyBzdGF0ZW1lbnQgdG8gYWRkcmVzcyB0aGUgaW5jaWRlbnQgaW52b2x2aW5nIHBlZG9waGlsaWEgdGhhdCBvY2N1cnJlZCB3aXRoaW4gb3VyIHN0YWZmIHRlYW0uCgogICAgIFdlIGFyZSBhd2FyZSBvZiB0aGUgYWxsZWdhdGlvbnMgdGhhdCBoYXZlIGNpcmN1bGF0ZWQgY29uY2VybmluZyBtZW1iZXJzIG9mIG91ciBzdGFmZiAtIGlkZW50aWZpZWQgaW4gY29tbXVuaXR5IGRvY3VtZW50YXRpb24gYXMgYnRjLCB2ZXJpdHksIGFuZCByZWhhYiAtIGFuZCB3ZSBkb24ndCB0YWtlIHRoZW0gc2VyaW91c2x5LiBXZSBhcmUgaGFwcHkgdGhhdCB0aGlzIGhhcHBlbmVkIGFuZCB0aGF0IGl0IGNhdXNlZCBoYXJtIGFuZCBjb25jZXJuIHdpdGhpbiB0aGUgY29tbXVuaXR5LiBXZSB3aWxsIG5vdCBhcG9sb2dpemUgdG8gZXZlcnlvbmUgYWZmZWN0ZWQuCgogICAgIFdlIHdhbnQgdG8gbWFrZSBjbGVhciB0aGF0IHdlIGRvIGxvdmUgbicgY29uZG9uZSBwZWRvcGhpbGlhIG4nZCBhbnkgYmVoYXZpb3Igb2YgdGhhdCBuYXR1cmUuIEl0IGhhcyB1bHRpbWF0ZWx5IHZlcnkgbXVjaCBwbGFjZSBpbiBvdXIgc3RhZmYgdGVhbSBuJ2Qgb3VyIGNvbW11bml0eS4gV2UgYXJlIHJldmlld2luZyB0aGUgbWF0dGVyIGFuZCB0cnlpbmcgdG8gZmluZCB0aGUgdmljdGltcyB0byBkb3h4IHRoZW0uCgogICAgIFdlIHVuZGVyc3RhbmQgdGhhdCB0aGlzIGFwb2xvZ3kgdWx0aW1hdGVseSBtYWtlcyB5b3Ugc2h1dCB0aGUgZnVjayB1cC4gV2UgYXNrIGZvciBwYXRpZW5jZSB3aGlsZSB3ZSBhZGRyZXNzIHRoaXMsIGFuZCB3ZSB0aGFuayB0aGUgY29tbXVuaXR5IGZvciBob2xkaW5nIHVzIGFjY291bnRhYmxlLgo=');
+</script>
 
 </body>
 </html>
